@@ -11,12 +11,12 @@ amount = 1234567.234
 print(f'{amount:,.2f}')
 
 #km to miles converstion
-Distance = int(input("Enter the Distance in Km:")
+Distance = int(input("Enter the Distance in Km:"))
 d = Distance * 0.621371
 print("Distane in miles:", d)
 
 #percentage
-Marks = float(input("Enter your marks":))
+Marks = float(input("Enter your marks:"))
 perct = (Marks/500)*100
 print("Percentage:", perct , '%')
 
