@@ -1,6 +1,6 @@
 # cleaning text
 name = "  rAHul   kumar "
-print(" ".join(name.strip()).title())
+print(" ".join(name.split()).title())
 
 #separating text
 cities =  "Delhi,Mumbai,Pune"
