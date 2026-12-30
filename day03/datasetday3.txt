@@ -1,0 +1,31 @@
+DROP TABLE IF EXISTS roadmap.contacts;
+
+CREATE TABLE roadmap.contacts (
+  contact_id integer PRIMARY KEY,
+  name       text NOT NULL,
+  city       text,
+  phone      text,
+  email      text
+);
+
+INSERT INTO roadmap.contacts VALUES
+ (1,'Aarav','Delhi','9810000001','aarav@mail.com'),
+ (2,'Bhavna','Mumbai','9820000002','bhavna@mail.com'),
+ (3,'Chirag',NULL,'9830000003',NULL),
+ (4,'Divya','',NULL,'divya@mail.com'),
+ (5,'Esha','Delhi','9850000005','esha@mail.com'),
+ (6,'Farhan','Pune',NULL,NULL),
+ (7,'Gauri',NULL,'9870000007','gauri@mail.com'),
+ (8,'Harsh','delhi','9880000008','harsh@mail.com'),
+ (9,'Ishaan','Mumbai',NULL,'ishaan@mail.com'),
+ (10,'Jaya','','9900000010',NULL),
+ (11,'Kunal','Pune','9910000011','kunal@mail.com'),
+ (12,'Lata','Jaipur','9920000012','lata@mail.com'),
+ (13,'Manav',NULL,NULL,NULL),
+ (14,'Nisha','Delhi','9940000014','nisha@mail.com'),
+ (15,'Om','Jaipur',NULL,'om@mail.com'),
+ (16,'Pooja','Mumbai','9960000016','pooja@mail.com'),
+ (17,'Qasim',NULL,'9970000017','qasim@mail.com'),
+ (18,'Riya','Lucknow','9980000018',NULL),
+ (19,'Sameer','Delhi',NULL,'sameer@mail.com'),
+ (20,'Tanya','',NULL,NULL);
